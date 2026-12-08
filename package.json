@@ -2,7 +2,7 @@
 	"name": "renovate-config",
 	"private": true,
 	"devDependencies": {
-		"renovate": "44.239.1"
+		"renovate": "45.15.3"
 	},
 	"scripts": {
 		"validate": "renovate-config-validator --strict *.json5"
